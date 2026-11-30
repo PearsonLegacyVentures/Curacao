@@ -56,3 +56,6 @@ h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.06em;line-hei
 
 /* Accessible emphasis inside light article notice cards */
 .prose .notice strong{color:#16493f}
+
+/* Keep destination article ahead of enquiry sidebar on mobile */
+@media(max-width:840px){.body-layout .sidebar{order:2}}
