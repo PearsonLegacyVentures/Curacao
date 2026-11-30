@@ -53,3 +53,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.06em;line-hei
 .destination-planning .intro p{max-width:960px;line-height:1.85}
 @media(max-width:900px){.destination-planning .grid.grid-3{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.destination-planning .grid.grid-3{grid-template-columns:1fr}.destination-planning .card-body{padding:23px}}
+
+/* Accessible emphasis inside light article notice cards */
+.prose .notice strong{color:#16493f}
+
+/* Keep destination article ahead of enquiry sidebar on mobile */
+@media(max-width:840px){.body-layout .sidebar{order:2}}
